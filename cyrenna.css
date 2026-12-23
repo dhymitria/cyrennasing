@@ -1,0 +1,29 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;1,400;1,900&display=swap");
+
+/* COR PRINCIPAL: troque o #b30000 para mudar todos os detalhes */
+.asn { --cor: #b30000; }
+
+/* Moldura */
+.asn { position: relative; width: 500px; max-width: 100%; height: 210px; margin: 10px auto; box-sizing: border-box; border: 6px solid #fafafa; outline: 1px solid #ddd; overflow: hidden; background: #222; }
+.asn * { box-sizing: border-box; }
+
+/* Gif de fundo */
+.asn .asn-img { position: absolute; top: 0; left: 0; width: 100%; height: 100%; max-width: none; object-fit: cover; filter: grayscale(35%); transition: all .8s ease; }
+.asn:hover .asn-img { transform: scale(1.07); filter: grayscale(0); }
+
+/* Sombra */
+.asn .asn-luz { position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(to top, rgba(0,0,0,.75), rgba(0,0,0,0) 75%); }
+
+/* Selo com o link do perfil */
+.asn a.asn-circ { position: absolute; top: 18px; right: 18px; width: 64px; height: 64px; border: 1px solid rgba(255,255,255,.75); border-radius: 50%; font: italic 900 20px/60px 'Playfair Display', Georgia, serif; text-align: center; text-decoration: none; color: #fff !important; transition: all .8s ease; }
+.asn a.asn-circ:before { content: ""; position: absolute; z-index: -1; top: 8px; left: 8px; right: 8px; bottom: 8px; border-radius: 50%; background: var(--cor); opacity: .75; }
+.asn a.asn-circ { z-index: 1; }
+.asn:hover a.asn-circ { transform: scale(1.15); }
+
+/* Textos */
+.asn .asn-txt { position: absolute; left: 22px; right: 22px; bottom: 18px; text-align: left; }
+.asn .asn-tit { display: block; font: italic 900 32px/1 'Playfair Display', Georgia, serif; color: #fff; letter-spacing: -.5px; }
+.asn .asn-tit:after { content: ""; display: block; width: 40px; height: 3px; margin: 10px 0; background: var(--cor); transition: width .8s ease; }
+.asn:hover .asn-tit:after { width: 120px; }
+.asn .asn-frase { display: block; font: 400 11px/1.6 'Playfair Display', Georgia, serif; color: #ddd; }
+.asn .asn-frase i { color: #fff; background: var(--cor); padding: 0 4px; }
